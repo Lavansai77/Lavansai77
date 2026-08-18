@@ -56,14 +56,10 @@ I enjoy working at the intersection of **product thinking** and **engineering de
 
 ## 🚀 Featured Projects
 
-### 🤖 AI-First CRM System
-> Full-stack Healthcare Professional (HCP) interaction logger with an integrated AI agent layer
+### Fitness Management System
+> A MERN-based fitness management system that provides personalized diet and workout plans based on fitness goals and budget. It also includes calorie calculation and workout scheduling features.
 
-- **Frontend:** React + Redux for interaction logging, filtering, and AI-assisted summaries
-- **Backend:** Python FastAPI with RESTful endpoints and PostgreSQL persistence
-- **AI Layer:** LangGraph agent pipeline using Groq's LLM for intelligent call summarisation and next-step suggestions
-- **Stack:** `React` `Redux` `TypeScript` `FastAPI` `PostgreSQL` `LangGraph` `Groq`
-
+**Stack:** MongoDB Express.js React.js Node.js Bootstrap JWT. [View Repo ->](https://github.com/Lavansai77/Min_Proj.git)
 ---
 
 ### 🎵 Music Player
